@@ -50,7 +50,7 @@ This project analyzes avian influenza (bird flu) outbreak data across Nigeria to
 
 ---
 
-## 📸 Visualizations
+## Visualizations
 - Yearly trends  
 - Monthly/seasonal distribution  
 - Heatmap (Year vs Month)  
@@ -58,7 +58,7 @@ This project analyzes avian influenza (bird flu) outbreak data across Nigeria to
 
 ---
 
-## 🚀 How to Run
+## How to Run
 1. Clone this repo:
    ```bash
    git clone https://github.com/Yunglegend-coder/avian-influenza-analysis.git
