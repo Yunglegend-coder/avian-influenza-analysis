@@ -1,7 +1,7 @@
-# 🦠 Avian Influenza Outbreak Analysis in Africa
+# 🦠 Avian Influenza Outbreak Analysis in Nigeria 
 
 ## 📌 Project Overview
-This project analyzes avian influenza (bird flu) outbreak data across African countries to uncover **temporal and spatial patterns**. Using Python and data visualization, it explores **yearly, monthly, and seasonal trends** alongside **country-level comparisons**.
+This project analyzes avian influenza (bird flu) outbreak data across Nigeria to uncover **temporal and spatial patterns**. Using Python and data visualization, it explores **yearly, monthly, and seasonal trends** alongside **state-level comparisons**.
 
 ---
 
@@ -9,11 +9,12 @@ This project analyzes avian influenza (bird flu) outbreak data across African co
 - Python 🐍
 - pandas (data cleaning & wrangling)
 - matplotlib & seaborn (visualization)
+- geopandas (map visualization) 
 
 ---
 
 ## 📂 Dataset
-- Source: [FAO / OIE datasets or specify your source]
+- Source: [FAO / OIE datasets]
 - Key fields used:
   - `Observation_date`
   - `Country`
@@ -39,14 +40,12 @@ This project analyzes avian influenza (bird flu) outbreak data across African co
 
 4. **Country-Level Distribution**
    - Grouped by `Country` and `Year`
-   - Compared outbreak hotspots across Africa
-   - Focused analysis on **Nigeria** vs other countries
-
+   - Compared outbreak hotspots across Nigeria 
 ---
 
 ## 🔑 Key Insights
 - Outbreaks **peak during specific months**, confirming seasonal behavior.
-- Some countries are **recurrent hotspots**, reporting more frequent cases.
+- Some states are **recurrent hotspots**, reporting more frequent cases.
 - Outbreak intensity varies significantly **year-to-year**, highlighting the need for **active monitoring**.
 
 ---
